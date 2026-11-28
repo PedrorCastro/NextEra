@@ -1,9 +1,9 @@
 package com.nextera.domain.service;
 
 import java.time.LocalDate;
-import com.nextera.domain.model.GravidadeProblema;
+import com.nextera.domain.enums.GravidadeProblema;
 import com.nextera.domain.model.ObrigacaoFiscal;
-import com.nextera.domain.model.TicketPrioridade;
+import com.nextera.domain.enums.TicketPrioridade;
 
 public class PriorizacaoTicketService {
 

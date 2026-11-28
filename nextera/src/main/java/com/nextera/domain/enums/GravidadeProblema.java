@@ -1,4 +1,4 @@
-package com.nextera.domain.model;
+package com.nextera.domain.enums;
 
 public enum GravidadeProblema {
     BAIXA,

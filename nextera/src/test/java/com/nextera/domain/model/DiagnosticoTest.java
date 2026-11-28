@@ -10,6 +10,9 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.Instant;
 import java.util.UUID;
+
+import com.nextera.domain.enums.DiagnosticoStatus;
+import com.nextera.domain.enums.ResultadoDiagnostico;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

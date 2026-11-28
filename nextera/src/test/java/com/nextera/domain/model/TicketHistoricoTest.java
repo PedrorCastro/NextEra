@@ -7,6 +7,9 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.util.UUID;
+
+import com.nextera.domain.enums.TipoAutor;
+import com.nextera.domain.enums.TipoEventoTicket;
 import org.junit.jupiter.api.Test;
 
 class TicketHistoricoTest {

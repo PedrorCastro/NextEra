@@ -3,6 +3,9 @@ package com.nextera.domain.model;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.UUID;
+
+import com.nextera.domain.enums.TicketPrioridade;
+import com.nextera.domain.enums.TicketStatus;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

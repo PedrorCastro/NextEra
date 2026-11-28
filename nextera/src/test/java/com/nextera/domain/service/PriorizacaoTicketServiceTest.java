@@ -4,9 +4,9 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.time.LocalDate;
-import com.nextera.domain.model.GravidadeProblema;
+import com.nextera.domain.enums.GravidadeProblema;
 import com.nextera.domain.model.ObrigacaoFiscal;
-import com.nextera.domain.model.TicketPrioridade;
+import com.nextera.domain.enums.TicketPrioridade;
 import org.junit.jupiter.api.Test;
 
 class PriorizacaoTicketServiceTest {

@@ -1,4 +1,7 @@
 package com.nextera.domain.model;
+import com.nextera.domain.enums.TicketPrioridade;
+import com.nextera.domain.enums.TicketStatus;
+
 import java.time.Instant;
 import java.util.UUID;
 

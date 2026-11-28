@@ -1,5 +1,8 @@
 package com.nextera.domain.model;
 
+import com.nextera.domain.enums.DiagnosticoStatus;
+import com.nextera.domain.enums.ResultadoDiagnostico;
+
 import java.time.Instant;
 import java.util.UUID;
 
