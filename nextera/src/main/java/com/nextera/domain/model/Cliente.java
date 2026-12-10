@@ -26,7 +26,7 @@ public class Cliente {
 		this.email = email;
 		this.telefone = telefone;
 	}
-
+		
 	public UUID getId() {
 		return id;
 	}

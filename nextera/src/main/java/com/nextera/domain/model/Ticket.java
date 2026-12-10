@@ -34,6 +34,27 @@ public class Ticket {
         this.atualizadoEm = agora;
     }
 
+    public static Ticket reconstruir(UUID id,String titulo,String descricao,TicketStatus status,TicketPrioridade prioridade,UUID clienteId,UUID analistaId,Instant criadoEm,Instant atualizadoEm,Instant fechadoEm,Instant resolvidoEm,Instant aguardandoClienteEm){
+			return new Ticket(id,titulo,descricao,status,prioridade,clienteId,analistaId,criadoEm,atualizadoEm,fechadoEm,resolvidoEm,aguardandoClienteEm);
+	}
+
+	private Ticket(UUID id,String titulo,String descricao,TicketStatus status,TicketPrioridade prioridade,UUID clienteId,UUID analistaId,Instant criadoEm,Instant atualizadoEm,Instant fechadoEm,Instant resolvidoEm,Instant aguardandoClienteEm){
+        this.id = id;
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.status = status;
+        this.prioridade = prioridade;
+        this.clienteId = clienteId;
+        this.analistaId = analistaId;
+        validarDadosObrigatorios();
+        this.criadoEm = criadoEm;
+        this.atualizadoEm = atualizadoEm;
+        this.fechadoEm = fechadoEm;
+        this.resolvidoEm = resolvidoEm;
+        this.aguardandoClienteEm = aguardandoClienteEm;
+
+	}
+
 
     public UUID getId() {
         return id;
