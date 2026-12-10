@@ -6,6 +6,10 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import java.time.Instant;
 import java.util.UUID;
+import jakarta.persistence.Enumerated;
+import jakarta.persistence.EnumType;
+
+import com.nextera.domain.enums.StatusCliente;
 
 @Entity
 @Table(name = "clientes")
@@ -24,8 +28,9 @@ public class ClienteEntity {
     @Column(name = "email", nullable = false)
     private String email;
 
-    @Column(name = "ativo", nullable = false)
-    private boolean ativo;
+    @Enumerated(EnumType.STRING)
+    @Column(name = "status_cliente", nullable = false)
+    private StatusCliente statusCliente;
 
     @Column(name = "criado_em", nullable = false, updatable = false)
     private Instant criadoEm;
@@ -41,7 +46,7 @@ public class ClienteEntity {
             String nome,
             String telefone,
             String email,
-            boolean ativo,
+            StatusCliente statusCliente,
             Instant criadoEm,
             Instant atualizadoEm
     ) {
@@ -49,7 +54,7 @@ public class ClienteEntity {
         this.nome = nome;
         this.telefone = telefone;
         this.email = email;
-        this.ativo = ativo;
+        this.statusCliente = statusCliente;
         this.criadoEm = criadoEm;
         this.atualizadoEm = atualizadoEm;
     }
@@ -70,8 +75,8 @@ public class ClienteEntity {
         return email;
     }
 
-    public boolean isAtivo() {
-        return ativo;
+    public StatusCliente getStatusCliente() {
+        return statusCliente;
     }
 
     public Instant getCriadoEm() {
